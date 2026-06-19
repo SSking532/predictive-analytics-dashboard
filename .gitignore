@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+
+.venv/
+venv/
+env/
+
+.streamlit/
+
+.idea/
+.vscode/
+
+.DS_Store
+
+*.csv
+!data/sample_sales.csv
